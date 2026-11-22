@@ -105,10 +105,6 @@ JARVIS therefore treats the pathway to the answer as part of the result.
 
 ---
 
-# ARRSI 2026 research framing
-
-The ARRSI manuscript frames JARVIS as an **auditable research loop** rather than simply a chatbot or model-scale project.
-
 The central question is:
 
 > **Can repeated research actions produce auditable, transferable gains in the underlying system rather than merely better-looking outputs?**
@@ -120,7 +116,6 @@ The proposed scientific framing has four major pieces:
 3. Candidates must be evaluated under controlled budgets and retention criteria.
 4. Checkpoints, provenance, failures, and rejected candidates must remain inspectable.
 
-The ARRSI manuscript explicitly distinguishes executed V6 evidence from proposed V7 hypothesis tests.
 
 ---
 
